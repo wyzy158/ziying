@@ -3,14 +3,20 @@
   "wallpaper": "./bizhi.php",
   "warningText": "观影视提醒您,资源来自互联网，请不要相信视频中的任何广告，以免上当受骗。如若不听，后果自负",
  "lives": [
-	  {    
+	    {    
 		    "name": "观影视直播",
+            "type": 0,
+            "url": "https://kakaxi.indevs.in/ipv4.txt",
+            "playerType": 2
+        },
+	 {    
+		    "name": "观影视直播1",
             "type": 0,
             "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wyzy158/ZBYZDGX/main/live.txt",
             "playerType": 2
         },
 	   {    
-		    "name": "观影视直播1",
+		    "name": "观影视直播2",
             "type": 0,
             "url": "https://gh-proxy.com//raw.githubusercontent.com/wyzy158/ziying/refs/heads/main/zyzb.txt",
             "playerType": 2
